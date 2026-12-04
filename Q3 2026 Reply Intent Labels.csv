@@ -1,0 +1,841 @@
+reply_id,account_id,reply_body,intent_label,confidence,priority,next_action
+RPL-0001,ACC-11013,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0002,ACC-11070,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0003,ACC-10119,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0004,ACC-10573,"Wrong person, sorry. Procurement decides on anything with more than 131 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0005,ACC-10593,"Wrong person, sorry. Procurement decides on anything with more than 39 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0006,ACC-10538,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0007,ACC-10657,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0008,ACC-10291,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0009,ACC-11108,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0010,ACC-11074,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0011,ACC-10736,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0012,ACC-10954,I'm not the right person. Our IT lead handles software purchases.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0013,ACC-10150,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0014,ACC-11153,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0015,ACC-10123,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0016,ACC-10122,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0017,ACC-10947,We're trialling a few tools for our 41-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0018,ACC-10818,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0019,ACC-10887,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0020,ACC-10373,"Keep me posted, we could revisit after our planning cycle.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0021,ACC-10853,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0022,ACC-10312,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0023,ACC-10375,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,1.0,P3,Resend after they return
+RPL-0024,ACC-11184,"We're ready to move the team over. What does Enterprise cost for 49 users, and can you send a contract?",Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0025,ACC-10144,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0026,ACC-10027,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.9,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0027,ACC-11046,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0028,ACC-10899,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0029,ACC-10350,I'm not the right person. Our IT lead handles software purchases.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0030,ACC-10324,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0031,ACC-10370,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0032,ACC-11009,"We might look at this later, just not a priority right now.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0033,ACC-10752,What does it cost for students after we graduate? Just wondering for myself.,Student / personal,0.9,P4,"Send to education or self-serve, no rep time"
+RPL-0034,ACC-10010,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0035,ACC-10443,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0036,ACC-10542,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.9,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0037,ACC-10238,Is there a volume discount above 108 seats? We're comparing your quote to Confluence's.,Evaluating,0.9,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0038,ACC-10816,I'm not the right person. Our IT lead handles software purchases.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0039,ACC-10409,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0040,ACC-10848,I'm not the right person. Our IT lead handles software purchases.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0041,ACC-10911,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0042,ACC-10603,"We're consolidating on Microsoft Loop, so no need to follow up.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0043,ACC-11081,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0044,ACC-10219,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.85,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0045,ACC-10197,Is there a way to import our Confluence spaces without losing page history?,Product question,0.85,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0046,ACC-10723,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0047,ACC-10123,"We're ready to move the team over. What does Enterprise cost for 71 users, and can you send a contract?",Ready to buy,0.95,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0048,ACC-10461,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0049,ACC-10857,"Wrong person, sorry. Procurement decides on anything with more than 19 users.",Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0050,ACC-11033,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.85,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0051,ACC-11082,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0052,ACC-10932,We're trialling a few tools for our 140-person team. What makes Notion better for wikis?,Evaluating,0.85,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0053,ACC-10076,Do you offer free Plus for students? Our club has about 91 people on it.,Student / personal,0.9,P4,"Send to education or self-serve, no rep time"
+RPL-0054,ACC-10867,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.95,P4,"Close as lost, check in after 6-12 months"
+RPL-0055,ACC-10716,"Not interested, thanks.",Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0056,ACC-10828,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.85,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0057,ACC-10435,I'm not the right person. Our IT lead handles software purchases.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0058,ACC-10640,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,1.0,P3,Resend after they return
+RPL-0059,ACC-10350,"Not interested, thanks.",Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0060,ACC-10661,We're trialling a few tools for our 36-person team. What makes Notion better for wikis?,Evaluating,0.85,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0061,ACC-10491,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0062,ACC-10333,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0063,ACC-11125,"Please send an order form for Business, roughly 76 seats. We'd like to start next month.",Ready to buy,0.95,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0064,ACC-10555,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.95,P4,"Close as lost, check in after 6-12 months"
+RPL-0065,ACC-10814,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.95,P4,"Close as lost, check in after 6-12 months"
+RPL-0066,ACC-10309,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.85,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0067,ACC-10085,"Keep me posted, we could revisit after our planning cycle.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0068,ACC-11033,We don't plan to pay for a docs tool. Please stop emailing.,Unsubscribe,0.95,Suppress,Add to do-not-contact list now
+RPL-0069,ACC-10934,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.95,P4,"Close as lost, check in after 6-12 months"
+RPL-0070,ACC-10562,"Love the product, happy on free for the moment.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0071,ACC-11150,Can you send pricing for about 93 seats on Business? We'd want annual billing.,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0072,ACC-11016,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0073,ACC-10745,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.95,P4,"Close as lost, check in after 6-12 months"
+RPL-0074,ACC-10521,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.95,P4,"Close as lost, check in after 6-12 months"
+RPL-0075,ACC-10380,Please remove me from this list.,Unsubscribe,0.95,Suppress,Add to do-not-contact list now
+RPL-0076,ACC-10528,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0077,ACC-10892,We have 36 people in the workspace already. What's the process to upgrade everyone and get SSO?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0078,ACC-10066,Please remove me from this list.,Unsubscribe,0.95,Suppress,Add to do-not-contact list now
+RPL-0079,ACC-10420,Unsubscribe.,Unsubscribe,0.95,Suppress,Add to do-not-contact list now
+RPL-0080,ACC-10232,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0081,ACC-10054,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0082,ACC-11032,We're trialling a few tools for our 118-person team. What makes Notion better for wikis?,Evaluating,0.9,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0083,ACC-10870,"We might look at this later, just not a priority right now.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0084,ACC-10497,"We might look at this later, just not a priority right now.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0085,ACC-10589,"Love the product, happy on free for the moment.",Not now,0.7,P3,Set a follow-up task for the stated time
+RPL-0086,ACC-10357,Please remove me from this list.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0087,ACC-10880,I'm out of the office with limited email access and will reply when I'm back.,Out of office,0.9,P3,Resend after they return
+RPL-0088,ACC-10462,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0089,ACC-10888,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0090,ACC-10972,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0091,ACC-10918,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0092,ACC-10710,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0093,ACC-11150,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,0.9,P3,Resend after they return
+RPL-0094,ACC-10726,"Keep me posted, we could revisit after our planning cycle.",Not now,0.7,P3,Set a follow-up task for the stated time
+RPL-0095,ACC-10802,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0096,ACC-10027,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0097,ACC-10508,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.9,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0098,ACC-10492,I'm travelling this week and will get back to you as soon as I can.,Out of office,0.9,P3,Resend after they return
+RPL-0099,ACC-11145,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0100,ACC-10286,I'm not the right person. Our IT lead handles software purchases.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0101,ACC-10513,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0102,ACC-11119,"Not interested, thanks.",Not interested,0.95,P4,"Close, no follow-up this quarter"
+RPL-0103,ACC-10325,"Love the product, happy on free for the moment.",Not now,0.85,P3,Set a follow-up task for the stated time
+RPL-0104,ACC-10047,"Love the product, happy on free for the moment.",Not now,0.85,P3,Set a follow-up task for the stated time
+RPL-0105,ACC-10817,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0106,ACC-10680,Is there a way to import our Confluence spaces without losing page history?,Product question,0.8,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0107,ACC-11079,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0108,ACC-10751,"Keep me posted, we could revisit after our planning cycle.",Not now,0.75,P3,Set a follow-up task for the stated time
+RPL-0109,ACC-10152,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0110,ACC-10659,Not this quarter. The free plan works for us for now.,Not now,0.85,P3,Set a follow-up task for the stated time
+RPL-0111,ACC-10759,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,0.85,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0112,ACC-10646,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,0.95,P4,"Close, no follow-up this quarter"
+RPL-0113,ACC-10842,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0114,ACC-10635,"Not interested, thanks.",Not interested,0.95,P4,"Close, no follow-up this quarter"
+RPL-0115,ACC-10223,Please remove me from this list.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0116,ACC-10198,This mailbox is not monitored. For urgent matters contact the front desk.,Out of office,1.0,P3,Resend after they return
+RPL-0117,ACC-10110,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0118,ACC-11056,"Keep me posted, we could revisit after our planning cycle.",Not now,0.75,P3,Set a follow-up task for the stated time
+RPL-0119,ACC-11105,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.85,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0120,ACC-10378,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,1.0,P3,Resend after they return
+RPL-0121,ACC-10486,"Wrong person, sorry. Procurement decides on anything with more than 23 users.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0122,ACC-10053,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0123,ACC-10394,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0124,ACC-10759,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0125,ACC-10287,"Wrong person, sorry. Procurement decides on anything with more than 87 users.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0126,ACC-10413,"We might look at this later, just not a priority right now.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0127,ACC-10381,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0128,ACC-10374,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0129,ACC-10529,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0130,ACC-10078,We're trialling a few tools for our 41-person team. What makes Notion better for wikis?,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0131,ACC-10949,"Love the product, happy on free for the moment.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0132,ACC-10620,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0133,ACC-10002,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0134,ACC-10395,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0135,ACC-11160,"We might look at this later, just not a priority right now.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0136,ACC-11116,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0137,ACC-10058,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0138,ACC-11097,Not this quarter. The free plan works for us for now.,Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0139,ACC-10791,"Keep me posted, we could revisit after our planning cycle.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0140,ACC-11105,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0141,ACC-10332,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0142,ACC-10922,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0143,ACC-10709,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0144,ACC-11053,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0145,ACC-10493,We're trialling a few tools for our 41-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0146,ACC-10092,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0147,ACC-10164,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0148,ACC-11079,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0149,ACC-11057,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0150,ACC-10007,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0151,ACC-10879,Can you send pricing for about 102 seats on Business? We'd want annual billing.,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0152,ACC-10811,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0153,ACC-11105,We're trialling a few tools for our 77-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0154,ACC-10850,I'm not the right person. Our IT lead handles software purchases.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0155,ACC-10773,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0156,ACC-10774,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0157,ACC-11155,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0158,ACC-10432,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0159,ACC-10670,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0160,ACC-10273,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0161,ACC-10689,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0162,ACC-10340,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0163,ACC-11099,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0164,ACC-10146,We're trialling a few tools for our 30-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0165,ACC-10558,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0166,ACC-10280,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0167,ACC-10113,We're trialling a few tools for our 24-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0168,ACC-10642,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0169,ACC-10081,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0170,ACC-10739,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0171,ACC-11134,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0172,ACC-10506,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0173,ACC-10408,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0174,ACC-10577,We have 90 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0175,ACC-10290,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0176,ACC-10361,Is there a volume discount above 22 seats? We're comparing your quote to Confluence's.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0177,ACC-10226,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0178,ACC-10221,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0179,ACC-10292,Is there a volume discount above 26 seats? We're comparing your quote to Confluence's.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0180,ACC-10822,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0181,ACC-10669,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,1.0,P3,Resend after they return
+RPL-0182,ACC-10905,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0183,ACC-10488,"Wrong person, sorry. Procurement decides on anything with more than 69 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0184,ACC-10772,We have 64 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0185,ACC-10741,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0186,ACC-10559,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0187,ACC-10989,"Keep me posted, we could revisit after our planning cycle.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0188,ACC-10384,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0189,ACC-10298,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0190,ACC-10619,"Please send an order form for Business, roughly 58 seats. We'd like to start next month.",Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0191,ACC-10674,Our finance lead needs a quote for 17 seats before month end. Who do I talk to?,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0192,ACC-10117,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,1.0,P3,Resend after they return
+RPL-0193,ACC-10324,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0194,ACC-10798,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0195,ACC-10018,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0196,ACC-10639,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0197,ACC-10839,"Wrong person, sorry. Procurement decides on anything with more than 9 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0198,ACC-10785,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0199,ACC-10503,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0200,ACC-10204,"Keep me posted, we could revisit after our planning cycle.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0201,ACC-10019,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0202,ACC-10851,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0203,ACC-10280,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0204,ACC-10298,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0205,ACC-10202,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0206,ACC-11154,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0207,ACC-10093,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0208,ACC-10541,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0209,ACC-11156,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0210,ACC-10362,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0211,ACC-10695,"Wrong person, sorry. Procurement decides on anything with more than 95 users.",Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0212,ACC-10169,"Keep me posted, we could revisit after our planning cycle.",Not now,0.7,P3,Set a follow-up task for the stated time
+RPL-0213,ACC-10830,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0214,ACC-10209,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0215,ACC-10472,Is there a student discount? A few of us in my class use Notion and want Plus for cheaper.,Student / personal,0.8,P4,"Send to education or self-serve, no rep time"
+RPL-0216,ACC-10713,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,1.0,P3,Resend after they return
+RPL-0217,ACC-10734,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0218,ACC-10603,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0219,ACC-10380,I'm not the right person. Our IT lead handles software purchases.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0220,ACC-10615,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0221,ACC-10928,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0222,ACC-10763,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0223,ACC-11063,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0224,ACC-10495,Is there a volume discount above 100 seats? We're comparing your quote to Confluence's.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0225,ACC-11004,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0226,ACC-10322,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0227,ACC-10342,This mailbox is not monitored. For urgent matters contact the front desk.,Out of office,1.0,P3,Resend after they return
+RPL-0228,ACC-10694,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0229,ACC-10379,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0230,ACC-10377,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0231,ACC-11126,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0232,ACC-10046,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0233,ACC-10523,Our finance lead needs a quote for 61 seats before month end. Who do I talk to?,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0234,ACC-10324,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0235,ACC-10871,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0236,ACC-10835,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0237,ACC-10531,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0238,ACC-10458,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0239,ACC-10406,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0240,ACC-10576,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0241,ACC-10329,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0242,ACC-10551,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0243,ACC-11036,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0244,ACC-11079,"Please send an order form for Business, roughly 140 seats. We'd like to start next month.",Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0245,ACC-11188,This mailbox is not monitored. For urgent matters contact the front desk.,Out of office,1.0,P3,Resend after they return
+RPL-0246,ACC-10111,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0247,ACC-10191,Is there a volume discount above 29 seats? We're comparing your quote to Confluence's.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0248,ACC-10740,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0249,ACC-10646,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0250,ACC-10884,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0251,ACC-10050,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0252,ACC-10849,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0253,ACC-10211,We're trialling a few tools for our 128-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0254,ACC-10315,Do you offer free Plus for students? Our club has about 24 people on it.,Student / personal,1.0,P4,"Send to education or self-serve, no rep time"
+RPL-0255,ACC-11000,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0256,ACC-10740,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0257,ACC-10900,"Please send an order form for Business, roughly 29 seats. We'd like to start next month.",Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0258,ACC-10239,"Please send an order form for Business, roughly 133 seats. We'd like to start next month.",Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0259,ACC-10474,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0260,ACC-10529,"Keep me posted, we could revisit after our planning cycle.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0261,ACC-10396,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0262,ACC-11034,Is there a volume discount above 30 seats? We're comparing your quote to Confluence's.,Evaluating,0.9,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0263,ACC-10813,"Not interested, thanks.",Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0264,ACC-10626,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0265,ACC-10226,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0266,ACC-10530,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0267,ACC-10594,"Wrong person, sorry. Procurement decides on anything with more than 87 users.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0268,ACC-10952,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0269,ACC-10017,I'm not the right person. Our IT lead handles software purchases.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0270,ACC-10128,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0271,ACC-10993,Please remove me from this list.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0272,ACC-10932,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0273,ACC-10624,Unsubscribe.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0274,ACC-10779,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0275,ACC-11159,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0276,ACC-11005,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0277,ACC-10731,We have 23 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0278,ACC-10373,"We're ready to move the team over. What does Enterprise cost for 99 users, and can you send a contract?",Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0279,ACC-10825,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.9,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0280,ACC-10020,"Not interested, thanks.",Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0281,ACC-10335,"We're ready to move the team over. What does Enterprise cost for 82 users, and can you send a contract?",Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0282,ACC-10292,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0283,ACC-10654,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0284,ACC-10200,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0285,ACC-11153,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0286,ACC-10511,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0287,ACC-10862,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0288,ACC-10570,Is there a way to import our Confluence spaces without losing page history?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0289,ACC-10467,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0290,ACC-10238,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0291,ACC-10335,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0292,ACC-10539,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0293,ACC-10582,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0294,ACC-10857,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0295,ACC-10510,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,1.0,P3,Resend after they return
+RPL-0296,ACC-10986,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0297,ACC-10625,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0298,ACC-11075,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0299,ACC-10984,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0300,ACC-11113,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0301,ACC-10002,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0302,ACC-10123,We're trialling a few tools for our 80-person team. What makes Notion better for wikis?,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0303,ACC-10861,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0304,ACC-10752,What does it cost for students after we graduate? Just wondering for myself.,Student / personal,0.7,P4,"Send to education or self-serve, no rep time"
+RPL-0305,ACC-11091,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0306,ACC-10449,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0307,ACC-10882,"We're ready to move the team over. What does Enterprise cost for 32 users, and can you send a contract?",Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0308,ACC-11182,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0309,ACC-10959,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0310,ACC-10041,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,0.8,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0311,ACC-10779,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0312,ACC-10444,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0313,ACC-10007,We're trialling a few tools for our 123-person team. What makes Notion better for wikis?,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0314,ACC-11051,This mailbox is not monitored. For urgent matters contact the front desk.,Out of office,1.0,P3,Resend after they return
+RPL-0315,ACC-10224,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0316,ACC-10019,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0317,ACC-10865,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0318,ACC-10301,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0319,ACC-10727,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0320,ACC-10327,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0321,ACC-10592,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0322,ACC-10223,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0323,ACC-10155,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0324,ACC-10852,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0325,ACC-11073,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0326,ACC-10755,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0327,ACC-10125,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0328,ACC-10486,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0329,ACC-10972,Do you offer free Plus for students? Our club has about 25 people on it.,Student / personal,1.0,P4,"Send to education or self-serve, no rep time"
+RPL-0330,ACC-10296,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0331,ACC-10382,This mailbox is not monitored. For urgent matters contact the front desk.,Out of office,1.0,P3,Resend after they return
+RPL-0332,ACC-10911,"Please send an order form for Business, roughly 96 seats. We'd like to start next month.",Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0333,ACC-10192,We're trialling a few tools for our 61-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0334,ACC-10582,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0335,ACC-10099,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0336,ACC-10321,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0337,ACC-10765,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0338,ACC-10971,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0339,ACC-10434,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0340,ACC-11183,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0341,ACC-10528,"Keep me posted, we could revisit after our planning cycle.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0342,ACC-10382,"We might look at this later, just not a priority right now.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0343,ACC-10003,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0344,ACC-10058,"Keep me posted, we could revisit after our planning cycle.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0345,ACC-10253,Can you send pricing for about 28 seats on Business? We'd want annual billing.,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0346,ACC-10695,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0347,ACC-10497,"Keep me posted, we could revisit after our planning cycle.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0348,ACC-11190,We don't plan to pay for a docs tool. Please stop emailing.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0349,ACC-10888,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0350,ACC-11118,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0351,ACC-10620,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0352,ACC-10121,"Wrong person, sorry. Procurement decides on anything with more than 40 users.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0353,ACC-10345,"Not interested, thanks.",Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0354,ACC-10951,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0355,ACC-10413,"We might look at this later, just not a priority right now.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0356,ACC-10461,"We're ready to move the team over. What does Enterprise cost for 23 users, and can you send a contract?",Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0357,ACC-10882,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0358,ACC-10036,We're trialling a few tools for our 53-person team. What makes Notion better for wikis?,Evaluating,0.9,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0359,ACC-10961,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0360,ACC-10506,We don't plan to pay for a docs tool. Please stop emailing.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0361,ACC-11120,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.9,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0362,ACC-10952,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0363,ACC-10535,"We might look at this later, just not a priority right now.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0364,ACC-11145,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0365,ACC-10454,Please remove me from this list.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0366,ACC-11112,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0367,ACC-10204,What does it cost for students after we graduate? Just wondering for myself.,Student / personal,0.9,P4,"Send to education or self-serve, no rep time"
+RPL-0368,ACC-10089,Please remove me from this list.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0369,ACC-10448,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0370,ACC-10689,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0371,ACC-10047,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0372,ACC-10975,What does it cost for students after we graduate? Just wondering for myself.,Student / personal,0.9,P4,"Send to education or self-serve, no rep time"
+RPL-0373,ACC-10461,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0374,ACC-10457,I'm travelling this week and will get back to you as soon as I can.,Out of office,0.9,P3,Resend after they return
+RPL-0375,ACC-10591,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0376,ACC-10353,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0377,ACC-10969,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0378,ACC-10827,Not this quarter. The free plan works for us for now.,Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0379,ACC-10134,"Please send an order form for Business, roughly 38 seats. We'd like to start next month.",Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0380,ACC-10500,What does it cost for students after we graduate? Just wondering for myself.,Student / personal,0.9,P4,"Send to education or self-serve, no rep time"
+RPL-0381,ACC-11034,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0382,ACC-10998,"We might look at this later, just not a priority right now.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0383,ACC-10822,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0384,ACC-10521,"Love the product, happy on free for the moment.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0385,ACC-10664,"Not interested, thanks.",Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0386,ACC-10297,We're trialling a few tools for our 103-person team. What makes Notion better for wikis?,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0387,ACC-10981,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0388,ACC-10170,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0389,ACC-10751,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0390,ACC-11183,"Not interested, thanks.",Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0391,ACC-10431,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0392,ACC-10181,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0393,ACC-10739,"We're ready to move the team over. What does Enterprise cost for 121 users, and can you send a contract?",Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0394,ACC-11189,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0395,ACC-10117,"Love the product, happy on free for the moment.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0396,ACC-10435,We're trialling a few tools for our 89-person team. What makes Notion better for wikis?,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0397,ACC-10953,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0398,ACC-11097,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0399,ACC-10773,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0400,ACC-11038,We have 83 people in the workspace already. What's the process to upgrade everyone and get SSO?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0401,ACC-10307,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0402,ACC-10293,We're trialling a few tools for our 17-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0403,ACC-10781,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0404,ACC-10733,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0405,ACC-10795,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0406,ACC-11099,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0407,ACC-10127,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0408,ACC-10600,We're trialling a few tools for our 128-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0409,ACC-10369,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0410,ACC-10463,"Wrong person, sorry. Procurement decides on anything with more than 34 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0411,ACC-11162,This mailbox is not monitored. For urgent matters contact the front desk.,Out of office,1.0,P3,Resend after they return
+RPL-0412,ACC-10433,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0413,ACC-10910,"Wrong person, sorry. Procurement decides on anything with more than 107 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0414,ACC-10354,We're trialling a few tools for our 52-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0415,ACC-10535,How much is the Education plan per student? I'm asking for our study group.,Student / personal,1.0,P4,"Send to education or self-serve, no rep time"
+RPL-0416,ACC-10559,Can you send pricing for about 32 seats on Business? We'd want annual billing.,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0417,ACC-10401,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0418,ACC-10052,Is there a way to import our Confluence spaces without losing page history?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0419,ACC-10859,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0420,ACC-10411,"Wrong person, sorry. Procurement decides on anything with more than 8 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0421,ACC-10199,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0422,ACC-10467,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0423,ACC-10104,Is there a way to import our Confluence spaces without losing page history?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0424,ACC-10630,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0425,ACC-10740,Is there a way to import our Confluence spaces without losing page history?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0426,ACC-10949,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0427,ACC-10240,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0428,ACC-10530,We're trialling a few tools for our 169-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0429,ACC-10738,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0430,ACC-11035,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0431,ACC-11145,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0432,ACC-10835,Is there a way to import our Confluence spaces without losing page history?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0433,ACC-10956,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0434,ACC-10434,Our finance lead needs a quote for 103 seats before month end. Who do I talk to?,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0435,ACC-10957,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0436,ACC-10220,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0437,ACC-10325,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0438,ACC-10153,Our finance lead needs a quote for 34 seats before month end. Who do I talk to?,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0439,ACC-10402,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0440,ACC-10954,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0441,ACC-10968,"Wrong person, sorry. Procurement decides on anything with more than 19 users.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0442,ACC-11132,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0443,ACC-10764,"Not interested, thanks.",Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0444,ACC-10284,"Keep me posted, we could revisit after our planning cycle.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0445,ACC-10858,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0446,ACC-10281,"Not interested, thanks.",Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0447,ACC-10397,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0448,ACC-10180,We have 30 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0449,ACC-11043,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,0.8,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0450,ACC-10943,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0451,ACC-10201,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0452,ACC-11043,What's your data residency setup for EU customers?,Product question,0.8,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0453,ACC-10059,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0454,ACC-10954,"Love the product, happy on free for the moment.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0455,ACC-10631,Is there a student discount? A few of us in my class use Notion and want Plus for cheaper.,Student / personal,0.9,P4,"Send to education or self-serve, no rep time"
+RPL-0456,ACC-10218,I'm not the right person. Our IT lead handles software purchases.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0457,ACC-11046,"Keep me posted, we could revisit after our planning cycle.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0458,ACC-11047,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.8,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0459,ACC-10841,"Love the product, happy on free for the moment.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0460,ACC-11043,Not this quarter. The free plan works for us for now.,Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0461,ACC-10522,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0462,ACC-10235,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0463,ACC-11126,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0464,ACC-10974,We have 46 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0465,ACC-10965,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0466,ACC-11154,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0467,ACC-10091,What does it cost for students after we graduate? Just wondering for myself.,Student / personal,1.0,P4,"Send to education or self-serve, no rep time"
+RPL-0468,ACC-10561,Is there a volume discount above 79 seats? We're comparing your quote to Confluence's.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0469,ACC-11052,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0470,ACC-10619,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0471,ACC-10717,I'm not the right person. Our IT lead handles software purchases.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0472,ACC-10551,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0473,ACC-10362,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0474,ACC-10734,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0475,ACC-11185,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0476,ACC-10965,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0477,ACC-10897,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0478,ACC-10335,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0479,ACC-10799,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0480,ACC-10237,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0481,ACC-10750,"Love the product, happy on free for the moment.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0482,ACC-10125,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0483,ACC-10798,"Keep me posted, we could revisit after our planning cycle.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0484,ACC-10942,"Keep me posted, we could revisit after our planning cycle.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0485,ACC-10757,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.7,P2,"Contact the named person, referencing the original reply"
+RPL-0486,ACC-10459,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0487,ACC-10230,How much is the Education plan per student? I'm asking for our study group.,Student / personal,0.8,P4,"Send to education or self-serve, no rep time"
+RPL-0488,ACC-10587,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0489,ACC-10216,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0490,ACC-10354,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0491,ACC-10744,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0492,ACC-10078,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0493,ACC-10580,I'm not the right person. Our IT lead handles software purchases.,Referral,0.7,P2,"Contact the named person, referencing the original reply"
+RPL-0494,ACC-10299,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0495,ACC-10058,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0496,ACC-10263,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0497,ACC-10765,Is there a student discount? A few of us in my class use Notion and want Plus for cheaper.,Student / personal,0.8,P4,"Send to education or self-serve, no rep time"
+RPL-0498,ACC-10445,This mailbox is not monitored. For urgent matters contact the front desk.,Out of office,1.0,P3,Resend after they return
+RPL-0499,ACC-10629,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0500,ACC-10447,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0501,ACC-10896,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0502,ACC-10342,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0503,ACC-10654,I'm not the right person. Our IT lead handles software purchases.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0504,ACC-10166,Is there a way to import our Confluence spaces without losing page history?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0505,ACC-10664,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0506,ACC-10607,"Keep me posted, we could revisit after our planning cycle.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0507,ACC-10903,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0508,ACC-10672,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0509,ACC-10059,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0510,ACC-10430,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0511,ACC-10557,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0512,ACC-10798,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0513,ACC-10546,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0514,ACC-10010,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0515,ACC-11075,"Keep me posted, we could revisit after our planning cycle.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0516,ACC-10584,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0517,ACC-10681,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0518,ACC-11181,Is there a volume discount above 59 seats? We're comparing your quote to Confluence's.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0519,ACC-10902,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0520,ACC-10583,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0521,ACC-10283,This mailbox is not monitored. For urgent matters contact the front desk.,Out of office,1.0,P3,Resend after they return
+RPL-0522,ACC-10641,"Wrong person, sorry. Procurement decides on anything with more than 132 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0523,ACC-11119,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0524,ACC-10430,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0525,ACC-11111,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0526,ACC-10756,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0527,ACC-10283,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0528,ACC-10584,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0529,ACC-10164,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0530,ACC-10318,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0531,ACC-10060,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0532,ACC-10749,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0533,ACC-10479,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0534,ACC-10822,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0535,ACC-10486,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0536,ACC-10782,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0537,ACC-11130,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0538,ACC-10076,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0539,ACC-10362,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0540,ACC-10349,"Keep me posted, we could revisit after our planning cycle.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0541,ACC-10444,"Love the product, happy on free for the moment.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0542,ACC-10165,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0543,ACC-10419,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0544,ACC-10495,Is there a volume discount above 66 seats? We're comparing your quote to Confluence's.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0545,ACC-10258,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0546,ACC-11002,Is there a way to import our Confluence spaces without losing page history?,Product question,0.8,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0547,ACC-10992,"Keep me posted, we could revisit after our planning cycle.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0548,ACC-10047,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.8,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0549,ACC-10722,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0550,ACC-10737,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0551,ACC-10270,"We might look at this later, just not a priority right now.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0552,ACC-10549,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.8,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0553,ACC-10126,We're trialling a few tools for our 18-person team. What makes Notion better for wikis?,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0554,ACC-10194,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0555,ACC-11164,This mailbox is not monitored. For urgent matters contact the front desk.,Out of office,1.0,P3,Resend after they return
+RPL-0556,ACC-11185,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.8,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0557,ACC-10396,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0558,ACC-10119,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0559,ACC-10525,Is there a volume discount above 84 seats? We're comparing your quote to Confluence's.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0560,ACC-10040,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0561,ACC-11118,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0562,ACC-10380,Is there a way to import our Confluence spaces without losing page history?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0563,ACC-10225,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0564,ACC-11001,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0565,ACC-10293,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0566,ACC-10101,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0567,ACC-11038,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0568,ACC-10469,I'm not the right person. Our IT lead handles software purchases.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0569,ACC-10930,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0570,ACC-10943,"Keep me posted, we could revisit after our planning cycle.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0571,ACC-10349,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0572,ACC-11061,Is there a way to import our Confluence spaces without losing page history?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0573,ACC-10706,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0574,ACC-10995,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0575,ACC-10229,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0576,ACC-10867,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0577,ACC-10786,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0578,ACC-10841,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0579,ACC-11172,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0580,ACC-10843,"Wrong person, sorry. Procurement decides on anything with more than 64 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0581,ACC-10905,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0582,ACC-10115,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0583,ACC-10745,We don't plan to pay for a docs tool. Please stop emailing.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0584,ACC-10042,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0585,ACC-10047,This mailbox is not monitored. For urgent matters contact the front desk.,Out of office,1.0,P3,Resend after they return
+RPL-0586,ACC-10044,Our finance lead needs a quote for 32 seats before month end. Who do I talk to?,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0587,ACC-10604,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0588,ACC-11036,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0589,ACC-11067,"Wrong person, sorry. Procurement decides on anything with more than 19 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0590,ACC-10584,I'm not the right person. Our IT lead handles software purchases.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0591,ACC-10961,"Keep me posted, we could revisit after our planning cycle.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0592,ACC-10574,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0593,ACC-10160,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0594,ACC-10578,Is there a way to import our Confluence spaces without losing page history?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0595,ACC-10039,We don't plan to pay for a docs tool. Please stop emailing.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0596,ACC-11105,"Wrong person, sorry. Procurement decides on anything with more than 72 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0597,ACC-10118,Is there a volume discount above 112 seats? We're comparing your quote to Confluence's.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0598,ACC-10493,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0599,ACC-10964,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0600,ACC-10802,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0601,ACC-10146,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0602,ACC-10640,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0603,ACC-10420,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0604,ACC-10937,"We're ready to move the team over. What does Enterprise cost for 100 users, and can you send a contract?",Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0605,ACC-10030,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0606,ACC-11195,Is there a volume discount above 116 seats? We're comparing your quote to Confluence's.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0607,ACC-10064,"Wrong person, sorry. Procurement decides on anything with more than 32 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0608,ACC-10259,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0609,ACC-11123,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0610,ACC-11027,We have 14 people in the workspace already. What's the process to upgrade everyone and get SSO?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0611,ACC-11155,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0612,ACC-10657,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0613,ACC-10771,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,1.0,P3,Resend after they return
+RPL-0614,ACC-11111,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0615,ACC-10261,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0616,ACC-10392,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0617,ACC-10207,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0618,ACC-10834,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0619,ACC-10104,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0620,ACC-11113,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0621,ACC-10793,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0622,ACC-10965,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0623,ACC-10847,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0624,ACC-10156,Can you send pricing for about 39 seats on Business? We'd want annual billing.,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0625,ACC-10177,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0626,ACC-10688,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0627,ACC-10127,We have 55 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0628,ACC-10583,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0629,ACC-10652,We don't plan to pay for a docs tool. Please stop emailing.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0630,ACC-11032,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0631,ACC-10056,"Love the product, happy on free for the moment.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0632,ACC-10151,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0633,ACC-10429,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0634,ACC-10764,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0635,ACC-10523,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0636,ACC-10488,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0637,ACC-10071,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0638,ACC-10408,"Wrong person, sorry. Procurement decides on anything with more than 103 users.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0639,ACC-10476,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0640,ACC-10012,We have 80 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0641,ACC-10260,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0642,ACC-10930,"Love the product, happy on free for the moment.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0643,ACC-11115,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0644,ACC-10261,"We might look at this later, just not a priority right now.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0645,ACC-10550,We don't plan to pay for a docs tool. Please stop emailing.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0646,ACC-10754,"Love the product, happy on free for the moment.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0647,ACC-10841,Unsubscribe.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0648,ACC-10104,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0649,ACC-10139,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0650,ACC-10215,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.8,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0651,ACC-10117,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,0.8,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0652,ACC-10973,I'm travelling this week and will get back to you as soon as I can.,Out of office,0.9,P3,Resend after they return
+RPL-0653,ACC-10684,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0654,ACC-10287,We're trialling a few tools for our 40-person team. What makes Notion better for wikis?,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0655,ACC-10987,We're trialling a few tools for our 97-person team. What makes Notion better for wikis?,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0656,ACC-10287,Is there a student discount? A few of us in my class use Notion and want Plus for cheaper.,Student / personal,0.7,P4,"Send to education or self-serve, no rep time"
+RPL-0657,ACC-10381,Unsubscribe.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0658,ACC-11076,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0659,ACC-10235,I'm travelling this week and will get back to you as soon as I can.,Out of office,0.9,P3,Resend after they return
+RPL-0660,ACC-10193,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0661,ACC-10637,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0662,ACC-10690,We don't plan to pay for a docs tool. Please stop emailing.,Unsubscribe,0.9,Suppress,Add to do-not-contact list now
+RPL-0663,ACC-10501,"Love the product, happy on free for the moment.",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0664,ACC-10822,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0665,ACC-11042,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0666,ACC-11130,Can you send pricing for about 51 seats on Business? We'd want annual billing.,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0667,ACC-10510,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0668,ACC-11140,"Keep me posted, we could revisit after our planning cycle.",Not now,0.7,P3,Set a follow-up task for the stated time
+RPL-0669,ACC-10262,"Wrong person, sorry. Procurement decides on anything with more than 100 users.",Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0670,ACC-10695,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0671,ACC-10249,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0672,ACC-10883,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0673,ACC-10753,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0674,ACC-11078,Our finance lead needs a quote for 108 seats before month end. Who do I talk to?,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0675,ACC-10553,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0676,ACC-10049,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0677,ACC-10649,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0678,ACC-11126,We have 80 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0679,ACC-10928,I'm not the right person. Our IT lead handles software purchases.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0680,ACC-10582,We're trialling a few tools for our 8-person team. What makes Notion better for wikis?,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0681,ACC-10209,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0682,ACC-10760,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0683,ACC-10025,"Love the product, happy on free for the moment.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0684,ACC-11107,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0685,ACC-10168,Our finance lead needs a quote for 41 seats before month end. Who do I talk to?,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0686,ACC-11028,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0687,ACC-10483,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0688,ACC-10335,"We just signed with Confluence for the whole company, so we're all set.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0689,ACC-10943,I'm not the right person. Our IT lead handles software purchases.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0690,ACC-10677,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0691,ACC-10023,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0692,ACC-10650,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0693,ACC-10103,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,0.9,P3,Resend after they return
+RPL-0694,ACC-10143,I'm travelling this week and will get back to you as soon as I can.,Out of office,0.9,P3,Resend after they return
+RPL-0695,ACC-10797,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0696,ACC-10925,"Keep me posted, we could revisit after our planning cycle.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0697,ACC-10034,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0698,ACC-10139,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,0.9,P3,Resend after they return
+RPL-0699,ACC-10789,"We might look at this later, just not a priority right now.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0700,ACC-10086,"Wrong person, sorry. Procurement decides on anything with more than 8 users.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0701,ACC-10760,"Keep me posted, we could revisit after our planning cycle.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0702,ACC-10090,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0703,ACC-11184,I'm not the right person. Our IT lead handles software purchases.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0704,ACC-10243,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0705,ACC-10875,This mailbox is not monitored. For urgent matters contact the front desk.,Out of office,1.0,P3,Resend after they return
+RPL-0706,ACC-11118,We have 23 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0707,ACC-10203,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0708,ACC-10732,I'm not the right person. Our IT lead handles software purchases.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0709,ACC-10710,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0710,ACC-10884,We're trialling a few tools for our 73-person team. What makes Notion better for wikis?,Evaluating,0.8,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0711,ACC-11007,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0712,ACC-10597,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0713,ACC-10942,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0714,ACC-10636,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0715,ACC-10984,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0716,ACC-10047,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0717,ACC-10487,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0718,ACC-11073,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0719,ACC-11027,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,1.0,P3,Resend after they return
+RPL-0720,ACC-10692,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0721,ACC-10235,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,1.0,P3,Resend after they return
+RPL-0722,ACC-10618,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0723,ACC-10072,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0724,ACC-10943,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0725,ACC-10007,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0726,ACC-10750,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0727,ACC-10216,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0728,ACC-10593,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0729,ACC-11180,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0730,ACC-10695,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0731,ACC-10932,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0732,ACC-10898,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0733,ACC-10155,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0734,ACC-10443,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0735,ACC-10500,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0736,ACC-10370,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0737,ACC-10845,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0738,ACC-11075,I'm not the right person. Our IT lead handles software purchases.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0739,ACC-11127,Is there a volume discount above 114 seats? We're comparing your quote to Confluence's.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0740,ACC-10195,We have 112 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0741,ACC-10915,We have 26 people in the workspace already. What's the process to upgrade everyone and get SSO?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0742,ACC-10836,"Please send an order form for Business, roughly 30 seats. We'd like to start next month.",Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0743,ACC-10733,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0744,ACC-10680,"We might look at this later, just not a priority right now.",Not now,0.7,P3,Set a follow-up task for the stated time
+RPL-0745,ACC-11171,Our finance lead needs a quote for 109 seats before month end. Who do I talk to?,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0746,ACC-10108,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0747,ACC-10431,Not this quarter. The free plan works for us for now.,Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0748,ACC-10208,Not this quarter. The free plan works for us for now.,Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0749,ACC-10092,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,0.8,P3,Set a follow-up task for the stated time
+RPL-0750,ACC-10592,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0751,ACC-10177,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0752,ACC-10482,"Keep me posted, we could revisit after our planning cycle.",Not now,0.7,P3,Set a follow-up task for the stated time
+RPL-0753,ACC-11034,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0754,ACC-10462,"Love the product, happy on free for the moment.",Not now,0.7,P3,Set a follow-up task for the stated time
+RPL-0755,ACC-10880,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,0.7,P3,Set a follow-up task for the stated time
+RPL-0756,ACC-10970,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.8,P2,"Contact the named person, referencing the original reply"
+RPL-0757,ACC-10334,"Keep me posted, we could revisit after our planning cycle.",Not now,0.7,P3,Set a follow-up task for the stated time
+RPL-0758,ACC-10067,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,0.9,P4,"Close as lost, check in after 6-12 months"
+RPL-0759,ACC-10291,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0760,ACC-11169,Can you show me how permissions work across teamspaces? Security will ask.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0761,ACC-10936,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0762,ACC-10324,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0763,ACC-10349,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0764,ACC-10844,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0765,ACC-10559,We're trialling a few tools for our 13-person team. What makes Notion better for wikis?,Evaluating,0.9,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0766,ACC-10141,"We might look at this later, just not a priority right now.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0767,ACC-10773,Not this quarter. The free plan works for us for now.,Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0768,ACC-10044,Do you offer free Plus for students? Our club has about 57 people on it.,Student / personal,0.9,P4,"Send to education or self-serve, no rep time"
+RPL-0769,ACC-10797,Can you send pricing for about 55 seats on Business? We'd want annual billing.,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0770,ACC-10267,I'm travelling this week and will get back to you as soon as I can.,Out of office,1.0,P3,Resend after they return
+RPL-0771,ACC-10381,Can you send pricing for about 128 seats on Business? We'd want annual billing.,Ready to buy,0.9,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0772,ACC-10265,Is there a volume discount above 135 seats? We're comparing your quote to Confluence's.,Evaluating,0.9,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0773,ACC-11045,"Love the product, happy on free for the moment.",Not now,0.9,P3,Set a follow-up task for the stated time
+RPL-0774,ACC-10451,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0775,ACC-10278,I'm not the right person. Our IT lead handles software purchases.,Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0776,ACC-10331,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,0.9,P2,"Contact the named person, referencing the original reply"
+RPL-0777,ACC-10635,What's your data residency setup for EU customers?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0778,ACC-11179,Is there a way to import our Confluence spaces without losing page history?,Product question,0.9,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0779,ACC-10846,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,0.9,P4,"Close, no follow-up this quarter"
+RPL-0780,ACC-10975,How much is the Education plan per student? I'm asking for our study group.,Student / personal,0.9,P4,"Send to education or self-serve, no rep time"
+RPL-0781,ACC-10776,"Keep me posted, we could revisit after our planning cycle.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0782,ACC-10722,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0783,ACC-10472,Can you show me how permissions work across teamspaces? Security will ask.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0784,ACC-10355,"We're consolidating on Microsoft Loop, so no need to follow up.",Lost to competitor,1.0,P4,"Close as lost, check in after 6-12 months"
+RPL-0785,ACC-10780,We don't plan to pay for a docs tool. Please stop emailing.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0786,ACC-10809,"Keep me posted, we could revisit after our planning cycle.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0787,ACC-11100,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0788,ACC-10638,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0789,ACC-11046,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0790,ACC-11123,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0791,ACC-10126,I just use it for my own notes. You'd want to talk to our ops manager.,Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0792,ACC-10712,Is there a student discount? A few of us in my class use Notion and want Plus for cheaper.,Student / personal,1.0,P4,"Send to education or self-serve, no rep time"
+RPL-0793,ACC-11009,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0794,ACC-10642,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0795,ACC-11013,We're trialling a few tools for our 91-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0796,ACC-10499,"I'm an intern here, so I can't make this call. Try our office manager.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0797,ACC-10016,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0798,ACC-11076,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0799,ACC-10166,"Interesting, but budgets are frozen until next year. Check back in Q1?",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0800,ACC-11026,Thanks for your message. I'm on leave until the 2nd and will respond then.,Out of office,1.0,P3,Resend after they return
+RPL-0801,ACC-10229,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0802,ACC-10492,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0803,ACC-10343,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0804,ACC-11162,We have 106 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0805,ACC-11028,Unsubscribe.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0806,ACC-11124,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0807,ACC-11109,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0808,ACC-11094,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0809,ACC-10904,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0810,ACC-11092,"Not interested, thanks.",Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0811,ACC-11031,"Please send an order form for Business, roughly 140 seats. We'd like to start next month.",Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0812,ACC-10094,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0813,ACC-11034,"Forwarding to our head of engineering, who owns tooling decisions.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0814,ACC-10294,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0815,ACC-10277,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0816,ACC-10801,We have 34 people in the workspace already. What's the process to upgrade everyone and get SSO?,Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0817,ACC-10164,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0818,ACC-11195,Not this quarter. The free plan works for us for now.,Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0819,ACC-11114,Can Notion sync with Jira and Slack? That would decide it for us.,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0820,ACC-10334,How much is the Education plan per student? I'm asking for our study group.,Student / personal,1.0,P4,"Send to education or self-serve, no rep time"
+RPL-0821,ACC-10343,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0822,ACC-10696,"We're ready to move the team over. What does Enterprise cost for 52 users, and can you send a contract?",Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0823,ACC-10352,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0824,ACC-10020,"Love the product, happy on free for the moment.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0825,ACC-10646,"We might look at this later, just not a priority right now.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0826,ACC-10083,"Please send an order form for Business, roughly 70 seats. We'd like to start next month.",Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
+RPL-0827,ACC-10163,We're trialling a few tools for our 121-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0828,ACC-10007,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0829,ACC-10158,We're trialling a few tools for our 54-person team. What makes Notion better for wikis?,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0830,ACC-10107,We don't plan to pay for a docs tool. Please stop emailing.,Not interested,1.0,P4,"Close, no follow-up this quarter"
+RPL-0831,ACC-10472,I'm out of the office with limited email access and will reply when I'm back.,Out of office,1.0,P3,Resend after they return
+RPL-0832,ACC-11135,"Good timing in theory, but we're mid-reorg. Maybe in a few months.",Not now,1.0,P3,Set a follow-up task for the stated time
+RPL-0833,ACC-10579,What's your data residency setup for EU customers?,Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0834,ACC-11015,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0835,ACC-10699,"Does Business include SAML SSO and audit logs, or is that Enterprise only?",Product question,1.0,P2,"Answer the blocking question, loop in solutions engineer if needed"
+RPL-0836,ACC-10022,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0837,ACC-10028,Please remove me from this list.,Unsubscribe,1.0,Suppress,Add to do-not-contact list now
+RPL-0838,ACC-10733,"Wrong person, sorry. Procurement decides on anything with more than 56 users.",Referral,1.0,P2,"Contact the named person, referencing the original reply"
+RPL-0839,ACC-10693,How does Notion compare to Confluence for engineering docs? We're looking at both.,Evaluating,1.0,P1,Rep books a comparison call and sends competitor battlecard
+RPL-0840,ACC-10511,"Please send an order form for Business, roughly 56 seats. We'd like to start next month.",Ready to buy,1.0,P1,Rep calls within 1 working day and sends order form or quote
