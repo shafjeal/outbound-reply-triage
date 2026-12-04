@@ -105,6 +105,11 @@ def call_by(r):
 w["next_step"] = w.apply(call_by, axis=1)
 
 
+
+def people(n):
+    return f"{n} person" if n == 1 else f"{n} people"
+
+
 def reason(r):
     seats, wau, dom = r.company_domain_seats, r.weekly_active_users, r.company_domain
     lbl, t = r.intent_label, r.reply_trusted
@@ -122,7 +127,7 @@ def reason(r):
         return f"This is a school workspace with {r.student_signups} student sign-ups, so our education offer fits better than a sales call."
     if r.band == "Warm" and r.score < 60:
         ask = "asked how to upgrade" if lbl == "Ready to buy" else "said you're comparing tools"
-        return f"You {ask}, so I wanted to get you the right plan for your {seats} people at {dom} before you decide."
+        return f"You {ask}, so I wanted to get you the right plan for your {people(seats)} at {dom} before you decide."
     if r.band in ("Hot", "Warm"):
         pricing = f", and your team has looked at pricing {r.pricing_page_visits_30d} times this month" if r.churn_risk else ""
         if t and lbl == "Ready to buy":
@@ -130,13 +135,13 @@ def reason(r):
         if t and lbl == "Evaluating":
             return f"You mentioned you're comparing tools, and {wau} of your team use the workspace every week, so let's make sure a switch doesn't cost you that work."
         if t and lbl == "Product question":
-            return f"You had a question that could hold up rollout, so I want to answer it and show how the team plan handles it for your {seats} people."
+            return f"You had a question that could hold up rollout, so I want to answer it and show how the team plan handles it for your {people(seats)}."
         if t and lbl == "Referral":
-            return f"Your colleague pointed us to you, and {seats} people from {dom} already use the workspace, so you're the right person to talk plans with."
-        return f"{seats} people from {dom} are in your workspace and {wau} use it every week{pricing}, so you've outgrown the free plan."
+            return f"Your colleague pointed us to you, and {people(seats)} from {dom} already use the workspace, so you're the right person to talk plans with."
+        return f"{people(seats)} from {dom} are in your workspace and {wau} use it every week{pricing}, so you've outgrown the free plan."
     if r.band == "Nurture":
-        return f"You have {seats} people from {dom} in the workspace and {wau} using it each week, so we'll keep sharing tips until a team plan makes sense."
-    return f"With {seats} people from {dom} and {wau} using it each week, the free plan still covers what you need."
+        return f"You have {people(seats)} from {dom} in the workspace and {wau} using it each week, so we'll keep sharing tips until a team plan makes sense."
+    return f"With {people(seats)} from {dom} and {wau} using it each week, the free plan still covers what you need."
 
 
 w["reason"] = w.apply(reason, axis=1)
