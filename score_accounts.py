@@ -73,7 +73,7 @@ def band(r):
         return "Lost"
     if r.score >= 80:
         return "Hot"
-    if r.score >= 60:
+    if r.score >= 50:
         return "Warm"
     # A company that asked to buy or is comparing tools gets a rep reply even if the team is small
     if r.reply_trusted and r.domain_type == "company" and r.intent_label in ("Ready to buy", "Evaluating"):
@@ -125,7 +125,7 @@ def reason(r):
         return "This is a personal workspace with no company team behind it, so the free plan or a self-serve upgrade fits best."
     if r.domain_type in ("university", "k12_school"):
         return f"This is a school workspace with {r.student_signups} student sign-ups, so our education offer fits better than a sales call."
-    if r.band == "Warm" and r.score < 60:
+    if r.band == "Warm" and r.score < 50:
         ask = "asked how to upgrade" if lbl == "Ready to buy" else "said you're comparing tools"
         return f"You {ask}, so I wanted to get you the right plan for your {people(seats)} at {dom} before you decide."
     if r.band in ("Hot", "Warm"):
@@ -157,7 +157,17 @@ w["last_reply_date"] = w.reply_received_date.fillna("")
 w["last_reply_label"] = w.intent_label.where(w.replies > 0, "")
 w["converted_to_paid"] = w.converted_to_paid.map({True: "Yes", False: "No"})
 
-cols = ["rank", "account_id", "workspace_name", "company_domain", "domain_type", "rep_owner", "score", "band",
+# Output Daniel's call priority bands, and keep paid, unsubscribed and lost accounts in a separate status
+# column so the dashboard reads both straight from this file instead of working them out again.
+STATUS_TIERS = ["Already paid", "Do not contact", "Hold: check unsubscribe", "Lost"]
+TIER_TO_BAND = {"Hot": "Call now", "Warm": "Call this week", "Nurture": "Nurture", "Low": "Nurture"}
+w["status"] = w.band.where(w.band.isin(STATUS_TIERS), "")
+w["band"] = [
+    TIER_TO_BAND[t] if t in TIER_TO_BAND else ("Call now" if s >= 80 else "Call this week" if s >= 50 else "Nurture")
+    for t, s in zip(w.band, w.score)
+]
+
+cols = ["rank", "account_id", "workspace_name", "company_domain", "domain_type", "rep_owner", "score", "band", "status",
         "next_step", "churn_risk", "reason", "last_reply_label", "last_reply_date", "replies",
         "reply_trusted", "behaviour_score", "reply_points", "company_domain_seats", "weekly_active_users",
         "teamspaces", "integrations_connected", "pages_created_30d", "pricing_page_visits_30d", "industry",
@@ -174,7 +184,7 @@ if dupes:
 blank = out.account_id[out.band.isna() | (out.band.astype(str).str.strip() == "")].tolist()
 if blank:
     problems.append(f"Accounts with no band: {blank}")
-wrong = out[out.domain_type.isin(["personal", "university", "k12_school"]) & out.band.isin(["Hot", "Warm"])]
+wrong = out[out.domain_type.isin(["personal", "university", "k12_school"]) & out.band.isin(["Call now", "Call this week"]) & (out.status == "")]
 for _, r in wrong.iterrows():
     problems.append(f"{r.account_id}: {r.domain_type} account in {r.band}")
 jargon = out.account_id[out.reason.str.contains(r"\b(score|band|nurture)\b", case=False)].tolist()
@@ -188,11 +198,13 @@ if problems:
 
 out.to_csv(out_path, index=False)
 print(f"All checks passed. Saved {len(out)} rows to {os.path.basename(out_path)}\n")
-print("Count per band:")
-print(out.band.value_counts().to_string())
-print("\nHot call timing:")
-print(out[out.band == "Hot"].next_step.value_counts().to_string())
+print("Call queue (accounts with no status):")
+print(out[out.status == ""].band.value_counts().to_string())
+print("\nStatus (kept out of every call queue):")
+print(out[out.status != ""].status.value_counts().to_string())
+print("\nCall now timing:")
+print(out[(out.band == "Call now") & (out.status == "")].next_step.value_counts().to_string())
 print("\nTop 20:")
 pd.set_option("display.width", 250)
 pd.set_option("display.max_colwidth", 110)
-print(out.head(20)[["rank", "account_id", "rep_owner", "score", "band", "next_step", "reason"]].to_string(index=False))
+print(out.head(20)[["rank", "account_id", "rep_owner", "score", "band", "status", "next_step", "reason"]].to_string(index=False))

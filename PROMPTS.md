@@ -16,4 +16,4 @@ Build a single page that reads `Q3 2026 Rep Call List.csv` when it loads, so eve
 
 Restyled with coss ui components (Card, Table, Tabs, Combobox, Badge, Alert) on React, Vite and Tailwind CSS. The built page sits in the repo root and the source is in `dashboard/`.
 
-All 10 lookups match the call list. `paying-account-lookup.png` shows ACC-10801, a paying account, flagged as already a customer.
+The script writes the band (Call now, Call this week, Nurture) and a separate status column, and the dashboard reads both as they are, so the two can't disagree. All 10 lookups match the call list, as recorded in `LOOKUPS.md`. `paying-account-lookup.png` shows ACC-10801, a paying account, flagged as already a customer.

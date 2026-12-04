@@ -18,6 +18,7 @@ Turns Q3 2026 outbound email replies and product usage into a ranked call list, 
 | `Q3 2026 Outbound Email Reply Export.csv` | Input: the 840 raw replies |
 | `paying-account-lookup.png` | Dashboard screenshot of a paying account (ACC-10801) |
 | `PROMPTS.md` | Notes on the main prompts used to build each part |
+| `LOOKUPS.md` | Daniel's 10 rep lookups: what each should show, what the dashboard showed, and how to rerun them |
 
 `.env` holds the OpenRouter key and is kept out of the repo by `.gitignore`.
 
@@ -26,7 +27,8 @@ Turns Q3 2026 outbound email replies and product usage into a ranked call list, 
 - Points come from company seats, weekly active users, teamspaces, integrations, pages and pricing visits. Student sign-ups, total members and guests earn nothing.
 - Personal email domains are capped at 10 and schools at 20. Both look busy but none of them paid.
 - A reply only moves the score when its domain matches the account.
-- Paying, unsubscribed and lost accounts are kept out of the call queue whatever their score.
+- Bands: Call now (80-100), Call this week (50-79, or a company that asked to buy) and Nurture. `score_accounts.py` writes them and the dashboard reads them as they are.
+- Paying, unsubscribed and lost accounts get a status that keeps them out of the call queue whatever their score.
 
 ## Run it
 

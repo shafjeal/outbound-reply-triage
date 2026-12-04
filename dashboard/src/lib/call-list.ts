@@ -47,12 +47,6 @@ export const STATUS_LABEL: Record<Exclude<Status, "">, string> = {
   Lost: "Lost to a competitor",
 };
 
-export function callBandFor(score: number): CallBand {
-  if (score >= 80) return "Call now";
-  if (score >= 50) return "Call this week";
-  return "Nurture";
-}
-
 function parseCSV(text: string): Record<string, string>[] {
   const out: string[][] = [];
   let row: string[] = [];
@@ -83,8 +77,9 @@ export function parseCallList(text: string): Account[] {
     .map((raw) => {
       const a = { ...raw } as unknown as Account;
       for (const k of NUMBER_FIELDS) (a as unknown as Record<string, number>)[k] = Number(raw[k]);
-      a.callBand = callBandFor(a.score);
-      a.status = (STATUS_BANDS as string[]).includes(raw.band) ? (raw.band as Status) : "";
+      // Band and status come straight from score_accounts.py, so the page and the script never disagree.
+      a.callBand = raw.band as CallBand;
+      a.status = (STATUS_BANDS as string[]).includes(raw.status) ? (raw.status as Status) : "";
       a.inQueue = !a.status;
       return a;
     })

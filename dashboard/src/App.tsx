@@ -171,7 +171,7 @@ export default function App() {
     <Shell count={accounts.length} blanks={blanks}>
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <StatCard label="Call now" value={callNow.length} hint="Score 80-100, waiting for a call" tone="text-destructive-foreground" icon={<PhoneCallIcon />} />
-        <StatCard label="Call this week" value={callWeek.length} hint="Score 50-79" tone="text-warning-foreground" />
+        <StatCard label="Call this week" value={callWeek.length} hint="Score 50-79, or a team that asked to buy" tone="text-warning-foreground" />
         <StatCard label="Nurture" value={nurture.length} hint="Score 0-49" tone="text-info-foreground" />
         <StatCard
           label="Out of the queue"
