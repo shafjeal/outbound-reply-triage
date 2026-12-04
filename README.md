@@ -1,43 +1,37 @@
 # outbound-reply-triage
 
-Labels all 840 replies from the Q3 2026 outbound email campaign by buying intent, so reps know who to call first.
+Turns Q3 2026 outbound email replies and product usage into a ranked call list, so sales reps know which free workspaces to call first.
 
-## Files
+**Live dashboard:** https://shafjeal.github.io/outbound-reply-triage/
 
-- `Q3 2026 Outbound Email Reply Export.csv` - the 840 raw replies (input)
-- `label_replies.py` - sends replies to OpenRouter in batches of 20 and labels each one
-- `Q3 2026 Reply Intent Labels.csv` - the output, one row per reply
-- `.env` - holds `OPENROUTER_API_KEY`. Not in the repo (blocked by `.gitignore`)
+## What's here
 
-## Labels
+| File | What it does |
+| --- | --- |
+| `label_replies.py` | Labels all 840 email replies by buying intent through OpenRouter |
+| `score_accounts.py` | Scores all 1,200 flagged accounts 0-100 and ranks them into a call list |
+| `index.html`, `assets/` | Call list dashboard (built): look up any account and see its rank, score, band and what to say |
+| `dashboard/` | Dashboard source: React, Vite, Tailwind CSS and coss ui components |
+| `Q3 2026 Reply Intent Labels.csv` | Output of the labelling: one row per reply |
+| `Q3 2026 Rep Call List.csv` | Output of the scoring: one row per account, ranked |
+| `notion_flagged_accounts_q3_2026.csv` | Input: the 1,200 flagged free workspaces |
+| `Q3 2026 Outbound Email Reply Export.csv` | Input: the 840 raw replies |
+| `paying-account-lookup.png` | Dashboard screenshot of a paying account (ACC-10801) |
+| `PROMPTS.md` | Notes on the main prompts used to build each part |
 
-| Label | Meaning | Priority |
-| --- | --- | --- |
-| Ready to buy | Asks for an order form, contract, quote, seat pricing, or how to upgrade the whole team | P1 |
-| Evaluating | Comparing us with a rival, trialling tools, or asking for a discount against a competitor's quote | P1 |
-| Product question | A question that could block the deal: SSO, permissions, integrations, data residency, migration | P2 |
-| Referral | Points to someone else: IT lead, procurement, head of engineering, ops manager | P2 |
-| Not now | Interested later: next quarter, after a reorg or planning cycle, happy on free for now | P3 |
-| Out of office | An auto-reply | P3 |
-| Lost to competitor | Has signed with or is moving to another tool | P4 |
-| Not interested | A plain no | P4 |
-| Student / personal | A student, school or personal-use account | P4 |
-| Unsubscribe | Asks to be removed or to stop emailing | Suppress |
-| Needs review | Fits none of the above. The model does not guess | Review |
+`.env` holds the OpenRouter key and is kept out of the repo by `.gitignore`.
 
-## Output columns
+## How scoring works
 
-`reply_id, account_id, reply_body, intent_label, confidence, priority, next_action`
-
-`account_id` joins each label to the scored accounts.
-
-## Checks before saving
-
-The script refuses to save unless the file has exactly 840 rows, no duplicate `reply_id`s, no blank labels or account IDs, and only labels from the list. It then prints the count per label, 20 random rows and every reply with confidence below 0.7 for a manual review.
+- Points come from company seats, weekly active users, teamspaces, integrations, pages and pricing visits. Student sign-ups, total members and guests earn nothing.
+- Personal email domains are capped at 10 and schools at 20. Both look busy but none of them paid.
+- A reply only moves the score when its domain matches the account.
+- Paying, unsubscribed and lost accounts are kept out of the call queue whatever their score.
 
 ## Run it
 
 ```
-cd ~/Documents/outbound-reply-triage
-python3 label_replies.py
+python3 label_replies.py      # needs OPENROUTER_API_KEY in .env
+python3 score_accounts.py
+python3 -m http.server        # then open http://localhost:8000
 ```
