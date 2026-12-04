@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Call List Dashboard</title>
+<style>
+  :root {
+    --ink: #16202e; --muted: #5d6b7e; --line: #e2e6ec; --bg: #f6f7f9; --card: #fff;
+    --now: #c2410c; --now-bg: #fff1e8; --week: #a16207; --week-bg: #fef8e6;
+    --nurture: #1d4ed8; --nurture-bg: #eef3ff; --stop: #9f1239; --stop-bg: #fdeef2;
+    --paid: #15803d; --paid-bg: #e8f6ed;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+  header { background: var(--ink); color: #fff; padding: 20px 32px; }
+  header h1 { margin: 0; font-size: 21px; font-weight: 650; }
+  header p { margin: 4px 0 0; color: #b8c2d0; font-size: 13px; }
+  main { max-width: 1100px; margin: 0 auto; padding: 22px 32px 48px; }
+  .controls { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 10px; }
+  label.k { display: block; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 4px; }
+  .row { display: flex; gap: 8px; }
+  input#q, select#pick { flex: 1; width: 100%; font-size: 16px; padding: 11px 14px; border: 1.5px solid #c9d0da; border-radius: 10px; background: #fff; color: var(--ink); }
+  input#q:focus, select#pick:focus { outline: none; border-color: var(--ink); }
+  button { font-size: 14px; padding: 0 18px; border: 0; border-radius: 10px; background: var(--ink); color: #fff; cursor: pointer; white-space: nowrap; }
+  button.ghost { background: #fff; color: var(--ink); border: 1.5px solid #c9d0da; padding: 9px 16px; }
+  button.ghost.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .views { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; margin-bottom: 20px; }
+  .top { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .name { font-size: 23px; font-weight: 650; margin: 2px 0; }
+  .rank { text-align: right; }
+  .rank .big { font-size: 40px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+  .rank .big small { font-size: 18px; color: var(--muted); font-weight: 500; }
+  .rank .sub { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  .pill { display: inline-block; padding: 3px 11px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+  .customer { display: flex; align-items: center; gap: 10px; background: var(--paid-bg); color: var(--paid); border: 1px solid #b7e2c6; border-radius: 10px; padding: 10px 14px; font-weight: 600; margin-top: 16px; }
+  .blocked { display: flex; gap: 10px; background: var(--stop-bg); color: var(--stop); border: 1px solid #f3c1cf; border-radius: 10px; padding: 10px 14px; font-weight: 600; margin-top: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0 16px; }
+  .stat { background: var(--bg); border-radius: 10px; padding: 12px 14px; }
+  .stat .v { font-size: 20px; font-weight: 650; margin-top: 2px; }
+  .say { border-left: 4px solid var(--ink); background: var(--bg); padding: 12px 16px; border-radius: 0 10px 10px 0; font-size: 16px; }
+  .signals { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-top: 16px; font-size: 13px; color: var(--muted); }
+  .signals b { display: block; font-size: 17px; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .note { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
+  .missing { border-left: 4px solid var(--week); }
+  .missing p { margin: 0; font-size: 16px; }
+  h2 { font-size: 16px; margin: 0 0 12px; }
+  .bands { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .band { border-radius: 10px; padding: 12px 14px; }
+  .band .n { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .band .l { font-size: 13px; font-weight: 600; }
+  .band .a { font-size: 12px; opacity: .85; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.click { cursor: pointer; }
+  tr.click:hover td { background: var(--bg); }
+  .loader { display: none; }
+  @media (max-width: 760px) { .controls, .stats, .bands { grid-template-columns: 1fr 1fr; } .signals { grid-template-columns: repeat(3, 1fr); } main { padding: 16px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Call list dashboard</h1>
+  <p id="source">Loading the ranked call list...</p>
+</header>
+<main>
+  <div class="controls">
+    <form id="form" autocomplete="off">
+      <label class="k" for="q">Account ID</label>
+      <div class="row"><input id="q" placeholder="e.g. ACC-10809"><button type="submit">Look up</button></div>
+    </form>
+    <div>
+      <label class="k" for="pick">Or pick by workspace name</label>
+      <select id="pick"><option value="">Choose a workspace...</option></select>
+    </div>
+  </div>
+  <div class="views">
+    <button class="ghost on" id="vNow" type="button">Call now queue</button>
+    <button class="ghost" id="vWeek" type="button">Call this week queue</button>
+    <button class="ghost" id="vSchool" type="button">Top school account</button>
+  </div>
+
+  <div class="card loader" id="loader">
+    <p>The page couldn't read <code>Q3 2026 Rep Call List.csv</code>. Open it from a web server (GitHub Pages or <code>python3 -m http.server</code>), or load the file here:</p>
+    <input type="file" id="file" accept=".csv">
+  </div>
+
+  <div id="result"></div>
+
+  <div class="card">
+    <h2>All 1,200 accounts at a glance</h2>
+    <div class="bands" id="bands"></div>
+  </div>
+
+  <div class="card">
+    <h2 id="listTitle">Call now</h2>
+    <table>
+      <thead><tr><th>Rank</th><th>Account</th><th>Score</th><th>Rep</th><th>What to say</th></tr></thead>
+      <tbody id="list"></tbody>
+    </table>
+  </div>
+</main>
+
+<script>
+const CSV_FILE = "Q3 2026 Rep Call List.csv";
+const STATUS_BANDS = ["Already paid", "Do not contact", "Hold: check unsubscribe", "Lost"];
+const BAND_STYLE = { "Call now": ["--now", "--now-bg"], "Call this week": ["--week", "--week-bg"], "Nurture": ["--nurture", "--nurture-bg"] };
+const STATUS_LABEL = { "Already paid": "Already a customer", "Do not contact": "Do not contact", "Hold: check unsubscribe": "Hold: check unsubscribe", "Lost": "Lost to a competitor" };
+let rows = [], byId = new Map();
+
+function parseCSV(text) {
+  const out = []; let row = [], f = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"' && text[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(f); f = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(f); f = ""; if (row.length > 1 || row[0] !== "") out.push(row); row = [];
+    } else f += c;
+  }
+  if (f !== "" || row.length) { row.push(f); out.push(row); }
+  const head = out.shift();
+  return out.map(r => Object.fromEntries(head.map((h, i) => [h, (r[i] ?? "").trim()])));
+}
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = n => Number(n).toLocaleString("en-GB");
+const scoreBand = s => s >= 80 ? "Call now" : s >= 50 ? "Call this week" : "Nurture";
+function pill(b) { const [fg, bg] = BAND_STYLE[b]; return `<span class="pill" style="color:var(${fg});background:var(${bg})">${esc(b)}</span>`; }
+function statusPill(s) {
+  if (!s) return "";
+  const [fg, bg] = s === "Already paid" ? ["--paid", "--paid-bg"] : ["--stop", "--stop-bg"];
+  return ` <span class="pill" style="color:var(${fg});background:var(${bg})">${esc(STATUS_LABEL[s])}</span>`;
+}
+
+function load(text, label) {
+  rows = parseCSV(text).sort((a, b) => +a.rank - +b.rank);
+  byId.clear();
+  rows.forEach(r => {
+    r.score = +r.score; r.rank = +r.rank;
+    r.callBand = scoreBand(r.score);
+    r.status = STATUS_BANDS.includes(r.band) ? r.band : "";
+    r.inQueue = !r.status;
+    byId.set(r.account_id.toUpperCase(), r);
+  });
+  const blank = rows.filter(r => r.reason === "" || Number.isNaN(r.score));
+  document.getElementById("source").textContent =
+    `${fmt(rows.length)} accounts loaded from ${label}. Every number here is read from that file.` +
+    (blank.length ? ` Warning: ${blank.length} rows have a blank score or reason.` : "");
+
+  const pick = document.getElementById("pick");
+  [...rows].sort((a, b) => a.workspace_name.localeCompare(b.workspace_name) || a.company_domain.localeCompare(b.company_domain))
+    .forEach(r => pick.add(new Option(`${r.workspace_name} · ${r.company_domain} (${r.account_id})`, r.account_id)));
+
+  const queue = b => rows.filter(r => r.inQueue && r.callBand === b);
+  const tiles = [
+    ["Call now", queue("Call now").length, "Score 80-100, ready to call", BAND_STYLE["Call now"]],
+    ["Call this week", queue("Call this week").length, "Score 50-79", BAND_STYLE["Call this week"]],
+    ["Nurture", queue("Nurture").length, "Score 0-49", BAND_STYLE["Nurture"]],
+    ["Out of the queue", rows.filter(r => !r.inQueue).length,
+      STATUS_BANDS.map(s => `${rows.filter(r => r.status === s).length} ${STATUS_LABEL[s].toLowerCase()}`).join(", "), ["--stop", "--stop-bg"]],
+  ];
+  document.getElementById("bands").innerHTML = tiles.map(([l, n, a, [fg, bg]]) =>
+    `<div class="band" style="color:var(${fg});background:var(${bg})"><div class="n">${fmt(n)}</div><div class="l">${l}</div><div class="a">${a}</div></div>`).join("");
+  showQueue("Call now");
+  const hash = decodeURIComponent(location.hash.slice(1));
+  if (hash) { document.getElementById("q").value = hash; lookup(hash); }
+}
+
+function setView(id) { ["vNow", "vWeek", "vSchool"].forEach(v => document.getElementById(v).classList.toggle("on", v === id)); }
+
+function showQueue(band) {
+  const list = rows.filter(r => r.inQueue && r.callBand === band);
+  document.getElementById("listTitle").textContent = `${band}: ${fmt(list.length)} accounts, sorted by rank`;
+  document.getElementById("list").innerHTML = list.length ? list.map(r => `
+    <tr class="click" data-id="${esc(r.account_id)}">
+      <td class="num">#${fmt(r.rank)}</td>
+      <td><b>${esc(r.account_id)}</b> ${esc(r.workspace_name)}<br><span class="meta">${esc(r.company_domain)}</span></td>
+      <td class="num">${r.score}</td><td>${esc(r.rep_owner)}</td><td>${esc(r.reason)}</td>
+    </tr>`).join("") : `<tr><td colspan="5" class="meta">No accounts in this band are waiting for a call.</td></tr>`;
+  document.querySelectorAll("tr.click").forEach(el => el.onclick = () => {
+    document.getElementById("q").value = el.dataset.id; lookup(el.dataset.id); window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
+
+function lookup(input) {
+  const id = String(input).trim().toUpperCase();
+  const el = document.getElementById("result");
+  if (!id) { el.innerHTML = ""; return; }
+  const r = byId.get(id);
+  if (!r) {
+    el.innerHTML = `<div class="card missing"><p><b>${esc(id)}</b> isn't in the Q3 call list, so it has no score yet.</p>
+      <p class="note">Check the ID, or the workspace was flagged after this list was built.</p></div>`;
+    return;
+  }
+  location.hash = r.account_id;
+  document.getElementById("pick").value = r.account_id;
+  const queueLine = r.inQueue
+    ? `${r.callBand} queue #${fmt(rows.filter(x => x.inQueue && x.callBand === r.callBand && x.rank <= r.rank).length)} of ${fmt(rows.filter(x => x.inQueue && x.callBand === r.callBand).length)}`
+    : "Not in the call queue";
+  const banner = r.status === "Already paid"
+    ? `<div class="customer">✓ Already a customer. Don't sell to this account: ${esc(r.next_step.toLowerCase())}.</div>`
+    : r.status ? `<div class="blocked">${esc(STATUS_LABEL[r.status])}: ${esc(r.next_step)}.</div>` : "";
+  const reply = r.last_reply_label
+    ? `Last reply: ${esc(r.last_reply_label)} on ${esc(r.last_reply_date)}${r.reply_trusted === "No" ? " (its domain doesn't match this account, so it didn't change the score)" : ""}.`
+    : "No reply to outbound email.";
+  el.innerHTML = `
+  <div class="card" id="account">
+    <div class="top">
+      <div>
+        <div class="meta">${esc(r.account_id)} · ${esc(r.domain_type)} domain · Rep: ${esc(r.rep_owner)}</div>
+        <div class="name">${esc(r.workspace_name)}</div>
+        <div class="meta">${esc(r.company_domain)} · ${esc(r.industry || "Industry not set")} · ${esc(r.country)}</div>
+      </div>
+      <div class="rank">
+        <div class="big" data-k="rank">#${fmt(r.rank)} <small>of ${fmt(rows.length)}</small></div>
+        <div class="sub">${queueLine}</div>
+      </div>
+    </div>
+    ${banner}
+    <div class="stats">
+      <div class="stat"><label class="k">Score</label><div class="v" data-k="score">${r.score} / 100</div></div>
+      <div class="stat"><label class="k">Call priority band</label><div class="v" data-k="band">${pill(r.callBand)}${statusPill(r.status)}</div></div>
+      <div class="stat"><label class="k">Next step</label><div class="v" style="font-size:15px">${esc(r.next_step)}</div></div>
+      <div class="stat"><label class="k">Pricing visits, 30 days</label><div class="v">${fmt(r.pricing_page_visits_30d)}${r.churn_risk === "Yes" ? ' <span style="font-size:13px;color:var(--now)">comparing tools</span>' : ""}</div></div>
+    </div>
+    <div class="say"><label class="k">What to say</label><span data-k="reason">${esc(r.reason)}</span></div>
+    <div class="signals">
+      <div><b>${fmt(r.company_domain_seats)}</b>company seats</div>
+      <div><b>${fmt(r.weekly_active_users)}</b>weekly users</div>
+      <div><b>${fmt(r.teamspaces)}</b>teamspaces</div>
+      <div><b>${fmt(r.integrations_connected)}</b>integrations</div>
+      <div><b>${fmt(r.pages_created_30d)}</b>pages, 30 days</div>
+      <div><b>${esc(r.replies)}</b>email replies</div>
+    </div>
+    <p class="note">${reply}</p>
+  </div>`;
+}
+
+document.getElementById("form").onsubmit = e => { e.preventDefault(); lookup(document.getElementById("q").value); };
+document.getElementById("pick").onchange = e => { if (e.target.value) { document.getElementById("q").value = e.target.value; lookup(e.target.value); } };
+document.getElementById("vNow").onclick = () => { setView("vNow"); showQueue("Call now"); };
+document.getElementById("vWeek").onclick = () => { setView("vWeek"); showQueue("Call this week"); };
+document.getElementById("vSchool").onclick = () => {
+  setView("vSchool");
+  const top = rows.filter(r => r.domain_type === "university" || r.domain_type === "k12_school")[0];
+  if (top) { document.getElementById("q").value = top.account_id; lookup(top.account_id); window.scrollTo({ top: 0, behavior: "smooth" }); }
+};
+document.getElementById("file").onchange = e => {
+  const f = e.target.files[0]; if (!f) return;
+  f.text().then(t => { document.getElementById("loader").style.display = "none"; load(t, f.name); });
+};
+fetch(encodeURI(CSV_FILE))
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+  .then(t => load(t, CSV_FILE))
+  .catch(() => { document.getElementById("source").textContent = "Couldn't read the call list automatically."; document.getElementById("loader").style.display = "block"; });
+</script>
+</body>
+</html>
